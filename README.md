@@ -4,7 +4,7 @@ I build apps to automate, simplify and refine mine and my families life, I run t
 
 ## 💼 Work
 
-I’m a Software Engineer at Deliveroo. I build New Verticals consumer experiences across DoorDash, Deliveroo and Wolt, working across Go services and server driven UI.
+I’m a Software Engineer at Deliveroo building New Verticals consumer experiences across DoorDash, Deliveroo and Wolt, working across Go services and server driven UI.
 
 ## 🛠️ Projects
 
