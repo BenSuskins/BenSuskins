@@ -1,6 +1,6 @@
 # Hi, I’m Ben 👋
 
-I build apps to automate, simplify and refine mine and my families life, I run them all in my homelab.
+I build apps that make everyday life a bit easier for me and my family. I run them all in my homelab.
 
 ## 💼 Work
 
