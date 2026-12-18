@@ -8,11 +8,11 @@ I’m a Software Engineer at Deliveroo building New Verticals consumer experienc
 
 ## 🛠️ Projects
 
-- **[Family Hub](https://github.com/BenSuskins/family-hub)** · A self-hosted app for meal plans, recipes, shopping lists, chores and calendars. Go API, SQLite and a native SwiftUI app.
-- **[Wedding](https://github.com/BenSuskins/wedding)** · A bilingual wedding site I built for our own wedding, with household invites, per-guest RSVPs and an admin panel. Next.js, TypeScript and PostgreSQL.
-- **[Pub Golf](https://github.com/BenSuskins/pubgolf)** · A live scoreboard with QR-code invites and mobile score entry. Next.js frontend, Go API and server-sent events for live standings.
-- **[Display](https://github.com/BenSuskins/display)** · A battery-powered, fridge-mounted e-ink dashboard for trains, weather and what’s for dinner. ESP32 firmware with a TypeScript renderer running on Bun.
-- **[Homelab](https://github.com/BenSuskins/homelab)** · Ansible for Docker services and Terraform for Proxmox VMs and DNS.
-- **[Dotfiles](https://github.com/BenSuskins/dotfiles)** · A repeatable Apple Silicon setup with Nix flakes, nix-darwin and Home Manager.
+- **[Family Hub](https://github.com/BenSuskins/family-hub)** · A self-hosted app for meal plans, recipes, shopping lists, chores and calendars.
+- **[Wedding](https://github.com/BenSuskins/wedding)** · Self hosted wedding RSVP / information site.
+- **[Pub Golf](https://github.com/BenSuskins/pubgolf)** · A live scoreboard with QR-code invites and mobile score entry.
+- **[Display](https://github.com/BenSuskins/display)** · A battery-powered, fridge-mounted e-ink dashboard for my family.
+- **[Homelab](https://github.com/BenSuskins/homelab)** · Ansible and Terraform to manage my home server, plus a custom iOS app to control it all.
+- **[Dotfiles](https://github.com/BenSuskins/dotfiles)** · My local dev setups.
 
 [LinkedIn](https://www.linkedin.com/in/bensuskins)
