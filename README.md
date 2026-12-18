@@ -1,10 +1,10 @@
 # Hi, I’m Ben 👋
 
-Outside work, I build apps for things I do with family and friends, from planning dinner to keeping score at pub golf. I run most of them in my homelab.
+I build apps to automate, simplify and refine mine and my families life, I run them all in my homelab.
 
 ## 💼 Work
 
-I’m a Senior Software Engineer at Deliveroo. I build New Verticals consumer experiences across DoorDash, Deliveroo and Wolt, working across Go services and server-driven mobile UI.
+I’m a Senior Software Engineer at Deliveroo. I build New Verticals consumer experiences across DoorDash, Deliveroo and Wolt, working across Go services and server driven UI.
 
 ## 🛠️ Projects
 
