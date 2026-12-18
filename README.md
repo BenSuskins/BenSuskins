@@ -1,4 +1,6 @@
-# Ben Suskins
+# Hi, I’m Ben 👋
+
+Outside work, I build apps for things I do with family and friends, from planning dinner to keeping score at pub golf. I run most of them in my homelab.
 
 ## 💼 Work
 
